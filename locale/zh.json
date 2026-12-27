@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gmail MCP 连接",
+    "description": "通过 @mcp-z/mcp-gmail MCP 服务器连接 Gmail，智能体即可搜索和阅读邮件、发送和回复邮件、管理标签、归档消息，并把邮件会话导出为 CSV。配置方法：在 Google Cloud 创建 OAuth 客户端（桌面应用）并启用 Gmail API，然后把 GOOGLE_CLIENT_ID 和 GOOGLE_CLIENT_SECRET 写入 ~/.config/mcp-z/mcp-gmail/.env，再在浏览器中完成一次登录授权。"
+  }
+}

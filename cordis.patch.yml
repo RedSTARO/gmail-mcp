@@ -1,0 +1,8 @@
+- insert:
+    - id: gmail-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: gmail
+        transport: stdio
+        command: npx
+        args: ['-y', '@mcp-z/mcp-gmail']

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gmail MCP connection",
+    "description": "Connects Gmail through the @mcp-z/mcp-gmail MCP server so the agent can search and read messages, send and reply to email, manage labels, archive messages, and export threads to CSV. Setup: create a Google Cloud OAuth client (Desktop app) with the Gmail API enabled, then put GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET in ~/.config/mcp-z/mcp-gmail/.env and complete the one-time browser sign-in."
+  }
+}
