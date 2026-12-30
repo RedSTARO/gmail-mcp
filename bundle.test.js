@@ -9,6 +9,7 @@ const pkg = JSON.parse(read('package.json'));
 
 test('configuration only: no Host/Client entry or plugin dependencies', () => {
   assert.equal(pkg.name, '@local/gmail-mcp');
+  assert.equal(pkg.engines?.dsh, undefined, 'DSH admission depends on its MCP client, not a release number');
   assert.deepEqual(pkg.dsh, { bundle: { patch: './cordis.patch.yml' } });
   assert.deepEqual(pkg.exports, { './locale/*.json': './locale/*.json', './icon': './icon.svg' });
   for (const field of ['main', 'bin', 'dependencies', 'optionalDependencies', 'peerDependencies']) {
